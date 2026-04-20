@@ -1,0 +1,20 @@
+# Build directories
+build/
+build2/
+out/
+cmake-build-*/
+
+# Output generated images
+output/
+
+# VS/IDE settings
+.vscode/
+.vs/
+*.sln
+*.vcxproj
+*.user
+*.suo
+
+# System files
+.DS_Store
+Thumbs.db
